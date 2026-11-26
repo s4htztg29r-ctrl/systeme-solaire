@@ -1,0 +1,8 @@
+{
+  "name": "systeme-solaire",
+  "version": "0.1.0",
+  "description": "Thème sombre pixel art : le Soleil à gauche, les huit planètes à droite et une mascotte en combinaison spatiale",
+  "author": { "name": "Hamouuu" },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

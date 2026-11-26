@@ -1,0 +1,6 @@
+{
+  "name": "hamouuu-themes",
+  "description": "Les thèmes de Hamouuu pour Claude Code",
+  "owner": { "name": "Hamouuu" },
+  "plugins": [{ "name": "systeme-solaire", "source": "./" }]
+}
